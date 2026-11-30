@@ -25,6 +25,13 @@ export const routing = defineRouting({
     "/regulamin": { pl: "/regulamin", en: "/terms" },
     "/polityka-prywatnosci": { pl: "/polityka-prywatnosci", en: "/privacy-policy" },
     "/regulamin-newslettera": { pl: "/regulamin-newslettera", en: "/newsletter-terms" },
+    // Kampania grudniowa (tylko po polsku; wersja /en pokazuje tę samą treść i nie jest indeksowana).
+    "/wyzwanie": "/wyzwanie",
+    "/wyzwanie/dziekuje": "/wyzwanie/dziekuje",
+    "/test-lidera": "/test-lidera",
+    "/kalkulator-delegowania": "/kalkulator-delegowania",
+    "/warsztat": "/warsztat",
+    "/warsztat/dziekuje": "/warsztat/dziekuje",
   },
 });
 

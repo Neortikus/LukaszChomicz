@@ -1114,3 +1114,27 @@ button.btn:disabled { opacity: 0.6; cursor: wait; }
 .live-photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; margin-top: 28px; max-width: 900px; }
 .live-photos figure { margin: 0; }
 .live-photos figcaption { margin-top: 10px; font-size: 0.9rem; color: var(--text-soft); }
+
+/* ---------- Kampania grudniowa: wyzwanie, warsztat, test, kalkulator ---------- */
+.cp-narrow { max-width: 820px; }
+.cp-card { background: #fff; border: 1px solid var(--mist); border-radius: var(--radius); padding: clamp(20px, 3vw, 32px); margin: 0 0 18px; }
+.cp-card h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin-top: 6px; }
+.cp-card legend { font-family: var(--font-head); font-size: 0.8rem; font-weight: 600; color: var(--plum); padding: 0 6px; }
+.cp-card.is-missing { border-color: #a3243b; }
+.cp-q { font-weight: 600; margin-bottom: 12px; }
+.cp-scale { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; }
+.cp-scale label { display: flex; align-items: center; gap: 10px; border: 1px solid var(--mist); border-radius: var(--radius); padding: 10px 12px; cursor: pointer; font-size: 0.95rem; }
+.cp-scale label:has(input:checked) { border-color: var(--plum); background: var(--lavender); }
+.cp-scale input { accent-color: var(--plum); width: 18px; height: 18px; }
+.cp-quiz { display: grid; gap: 0; }
+.cp-quiz fieldset { min-width: 0; }
+.cp-result h2 { font-size: clamp(2rem, 5vw, 3rem); }
+.cp-days { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
+.cp-days li { background: #fff; border-left: 4px solid var(--accent); border-radius: var(--radius); padding: 18px 20px; }
+.cp-days strong { font-family: var(--font-head); display: block; margin-bottom: 4px; }
+.cp-program { margin: 0; padding: 0; list-style: none; display: grid; gap: 0; }
+.cp-program li { display: grid; grid-template-columns: 110px 1fr; gap: 16px; padding: 12px 0; border-top: 1px solid var(--mist); }
+.cp-program li:last-child { border-bottom: 1px solid var(--mist); }
+.cp-program time { font-family: var(--font-head); font-weight: 600; color: var(--plum); }
+@media (max-width: 520px) { .cp-program li { grid-template-columns: 1fr; gap: 2px; } }
+.cp-price { font-family: var(--font-head); font-weight: 800; font-size: clamp(2rem, 4vw, 2.8rem); }
