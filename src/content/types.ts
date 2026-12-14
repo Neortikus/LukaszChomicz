@@ -114,6 +114,7 @@ export type Content = {
     forWhom: { title: string; points: string[] };
     tools: { title: string; items: Item[] };
     steps: { title: string; items: Step[] };
+    summary: { title: string; rows: { label: string; value: string }[] };
     boundary: { title: string; body: string };
     actions: { more: string };
     explain: Explainer;

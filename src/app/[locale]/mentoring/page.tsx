@@ -19,6 +19,20 @@ export default async function MentoringPage({ params }: PageProps) {
         </a>
       </PageHead>
 
+      <section className="section section--lavender section--tight">
+        <div className="wrap split">
+          <h2>{m.summary.title}</h2>
+          <dl className="glance">
+            {m.summary.rows.map((r) => (
+              <div key={r.label}>
+                <dt>{r.label}</dt>
+                <dd>{r.value}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </section>
+
       <section className="section">
         <div className="wrap">
           <ExplainerBlock e={m.explain} />

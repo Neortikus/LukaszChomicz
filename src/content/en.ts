@@ -122,8 +122,8 @@ export const en: Content = {
     program: {
       name: "Manager 2.0 - from burnout to influence",
       body: [
-        "A 16-week individual programme. We meet regularly, between sessions you have specific things to try with your team, and I'm available when something falls apart.",
-        "The programme is built on my own W.I.Z.J.A. method, supported by DISC and Gallup CliftonStrengths, so we know from the start which strengths you're building on.",
+        "A 16-week individual programme. We meet regularly, between sessions you have specific things to try with your team. When something falls apart, you write to me and if needed we set up a short call.",
+        "The programme is built on my own W.I.Z.J.A. method. At the start you take my behavioural tests. If you already have DISC or Gallup CliftonStrengths results, we work with them too, so we know from the start which strengths you're building on.",
       ],
     },
     ceo: {
@@ -148,16 +148,29 @@ export const en: Content = {
       title: "What we work with",
       items: [
         { title: "The W.I.Z.J.A. method", body: "My own model for working with leaders, built on years of management and more than 70 mentoring relationships." },
-        { title: "DISC", body: "Shows your working and communication style, and how people on your team experience you." },
-        { title: "Gallup CliftonStrengths", body: "Points to the talents worth building on, instead of patching weaknesses." },
+        { title: "My tests", body: "Behavioural tests on my mentoring platform. They show your working style, your strengths and what drains your energy today." },
+        { title: "Your DISC and Gallup results", body: "If you've already done DISC or Gallup CliftonStrengths, bring the results. We work with them instead of repeating the assessment." },
       ],
     },
     steps: {
-      title: "How we start",
+      title: "Ways to start",
       items: [
         { title: "Free call", body: "30 minutes online. We check whether it's the right moment and whether I'm the right person for the job." },
-        { title: "Diagnosis", body: "DISC profile, Gallup strengths and a map of what drains your energy today." },
-        { title: "16 weeks of 1:1 work", body: "Regular sessions, assignments in between and decisions your team will notice." },
+        { title: "Diagnostic session", body: "60 minutes, paid. My tests or your DISC or Gallup results, a map of what drains your energy and first goals. If you join a programme within 14 days, its cost is deducted from the programme price." },
+        { title: "16-week programme", body: "Manager 2.0 or CEO 2.0. Weekly sessions, assignments in between and decisions your team will notice." },
+        { title: "Or 4 sessions on one topic", body: "When you have one specific issue: a difficult conversation with the board, a new role after promotion or a decision about changing jobs. You can always move on to the full programme." },
+        { title: "After the programme", body: "One session a month to keep what we've built and to have someone to talk new challenges through with." },
+      ],
+    },
+    summary: {
+      title: "At a glance",
+      rows: [
+        { label: "Who leads it", value: "Me, personally. 15 years of managing teams, more than 70 people mentored." },
+        { label: "For whom", value: "Managers and directors (Manager 2.0), CEOs and business owners (CEO 2.0)." },
+        { label: "Format", value: "1:1, online, from anywhere." },
+        { label: "Rhythm", value: "16 weeks, one session a week. Email between sessions, a short call when something is urgent." },
+        { label: "Who pays", value: "You or your company. VAT invoices are issued by Linkaris Sp. z o.o." },
+        { label: "First step", value: "A free 30-minute online call." },
       ],
     },
     boundary: {
@@ -231,9 +244,13 @@ export const en: Content = {
       title: "Frequently asked questions",
       items: [
         { q: "Is the first call paid?", a: "No. The first 30 minutes are free. Afterwards you know whether and how I can help, and I prepare a proposal." },
-        { q: "How long does mentoring last?", a: "The Manager 2.0 programme lasts 16 weeks. For CEO mentoring we agree the scope and length individually." },
+        { q: "How long does mentoring last?", a: "Manager 2.0 and CEO 2.0 last 16 weeks. If you have one specific issue, we can start with 4 sessions on one topic. After the programme you can stay on with one session a month." },
+        { q: "What is the diagnostic session?", a: "A paid 60-minute session on your situation. We run tests or work with results you already have, and set first goals. If you join a programme within 14 days, its cost is deducted from the programme price." },
+        { q: "Do I need DISC or Gallup results?", a: "No. At the start you take my behavioural tests. If you already have DISC or Gallup CliftonStrengths results, bring them and we'll work with them too." },
         { q: "Are sessions online?", a: "Yes, all sessions take place online. You join from wherever you feel comfortable, and we can work from anywhere in the world. My clients have joined from Kazakhstan and Dubai, among other places." },
-        { q: "Can my company pay for mentoring?", a: "Yes. Invoices are issued by Linkaris Sp. z o.o., so mentoring can be a company expense." },
+        { q: "Can my company pay for mentoring?", a: "Yes, that's common. We can set goals together with your manager or HR, and what you say in sessions stays between us. VAT invoices are issued by Linkaris Sp. z o.o." },
+        { q: "Can I contact you between sessions?", a: "Yes. You email me and I reply within one working day. When something is urgent, we set up a short call of up to 15 minutes." },
+        { q: "What if I need to move a session?", a: "Rescheduling is free if you let me know at least 24 hours in advance." },
         { q: "Does what we discuss stay between us?", a: "Yes. What you say in our sessions stays between us, also when your employer pays for the mentoring." },
       ],
     },

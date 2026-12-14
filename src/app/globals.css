@@ -1114,3 +1114,11 @@ button.btn:disabled { opacity: 0.6; cursor: wait; }
 .live-photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; margin-top: 28px; max-width: 900px; }
 .live-photos figure { margin: 0; }
 .live-photos figcaption { margin-top: 10px; font-size: 0.9rem; color: var(--text-soft); }
+
+/* Mentoring: blok "W skrócie" */
+.glance { margin: 0; display: grid; }
+.glance > div { display: grid; grid-template-columns: 160px 1fr; gap: 20px; padding: 14px 0; border-top: 1px solid var(--mist); }
+.glance > div:last-child { border-bottom: 1px solid var(--mist); }
+.glance dt { font-family: var(--font-head); font-weight: 700; font-size: 0.9rem; color: var(--plum); }
+.glance dd { margin: 0; }
+@media (max-width: 560px) { .glance > div { grid-template-columns: 1fr; gap: 2px; } }

@@ -122,8 +122,8 @@ export const pl: Content = {
     program: {
       name: "Menedżer 2.0 - z wypalenia do wpływu",
       body: [
-        "To 16-tygodniowy program pracy indywidualnej. Spotykamy się regularnie, między sesjami masz konkretne zadania do przetestowania w swoim zespole, a ja jestem dostępny, kiedy coś się sypie.",
-        "Program opiera się na mojej autorskiej metodzie W.I.Z.J.A. Uzupełniają ją profil DISC i Gallup CliftonStrengths, żebyśmy od początku wiedzieli, na jakich mocnych stronach budujesz.",
+        "To 16-tygodniowy program pracy indywidualnej. Spotykamy się regularnie, między sesjami masz konkretne zadania do przetestowania w swoim zespole. Gdy coś się sypie, piszesz do mnie i w razie potrzeby umawiamy krótki telefon.",
+        "Program opiera się na mojej autorskiej metodzie W.I.Z.J.A. Na starcie robisz moje testy behawioralne. Jeśli masz już wyniki DISC albo Gallup CliftonStrengths, pracujemy też na nich, żebyśmy od początku wiedzieli, na jakich mocnych stronach budujesz.",
       ],
     },
     ceo: {
@@ -148,16 +148,29 @@ export const pl: Content = {
       title: "Na czym pracujemy",
       items: [
         { title: "Metoda W.I.Z.J.A.", body: "Mój autorski model pracy z liderem, zbudowany na doświadczeniu z zarządzania i z ponad 70 procesów mentoringowych." },
-        { title: "DISC", body: "Pokazuje Twój styl działania i komunikacji oraz to, jak odbierają Cię ludzie w zespole." },
-        { title: "Gallup CliftonStrengths", body: "Wskazuje talenty, na których warto budować, zamiast łatać słabe strony." },
+        { title: "Moje testy", body: "Testy behawioralne na mojej platformie mentoringowej. Pokazują Twój styl działania, mocne strony i to, co dziś zabiera Ci energię." },
+        { title: "Twoje wyniki DISC i Gallupa", body: "Jeśli robiłeś już DISC albo Gallup CliftonStrengths, przynieś wyniki. Pracujemy na nich, zamiast powtarzać badania." },
       ],
     },
     steps: {
-      title: "Jak zaczynamy",
+      title: "Jak możemy zacząć",
       items: [
         { title: "Bezpłatna rozmowa", body: "30 minut online. Sprawdzamy, czy to dobry moment i czy jestem właściwą osobą do tej pracy." },
-        { title: "Diagnoza", body: "Profil DISC, mocne strony według Gallupa i mapa tego, co dziś zabiera Ci energię." },
-        { title: "16 tygodni pracy 1:1", body: "Regularne sesje, zadania między spotkaniami i decyzje, które widać w Twoim zespole." },
+        { title: "Sesja diagnostyczna", body: "60 minut, płatna. Moje testy albo Twoje wyniki DISC czy Gallupa, mapa tego, co zabiera Ci energię, i pierwsze cele. Jeśli w ciągu 14 dni wejdziesz w program, jej koszt odliczam od ceny programu." },
+        { title: "Program 16 tygodni", body: "Menedżer 2.0 albo CEO 2.0. Sesje co tydzień, zadania między spotkaniami i decyzje, które widać w Twoim zespole." },
+        { title: "Albo 4 sesje na jeden temat", body: "Gdy masz jedną konkretną sprawę: trudną rozmowę z zarządem, nową rolę po awansie albo decyzję o zmianie pracy. Z tej ścieżki zawsze możesz przejść do pełnego programu." },
+        { title: "Po programie", body: "Sesja raz w miesiącu, żeby utrzymać to, co zbudowaliśmy, i mieć z kim przegadać nowe wyzwania." },
+      ],
+    },
+    summary: {
+      title: "W skrócie",
+      rows: [
+        { label: "Kto prowadzi", value: "Ja, osobiście. 15 lat zarządzania zespołami, ponad 70 osób w mentoringu." },
+        { label: "Dla kogo", value: "Menedżerowie i dyrektorzy (Menedżer 2.0), prezesi i właściciele firm (CEO 2.0)." },
+        { label: "Forma", value: "1 na 1, online, z dowolnego miejsca." },
+        { label: "Rytm", value: "16 tygodni, sesja co tydzień. Między sesjami kontakt mailowy, w pilnej sprawie krótki telefon." },
+        { label: "Kto płaci", value: "Ty albo Twoja firma. Fakturę VAT wystawia Linkaris Sp. z o.o." },
+        { label: "Pierwszy krok", value: "Bezpłatna rozmowa online, 30 minut." },
       ],
     },
     boundary: {
@@ -231,9 +244,13 @@ export const pl: Content = {
       title: "Najczęstsze pytania",
       items: [
         { q: "Czy pierwsza rozmowa jest płatna?", a: "Nie. Pierwsze 30 minut jest bezpłatne. Po rozmowie wiesz, czy i jak mogę pomóc, a ja przygotowuję propozycję." },
-        { q: "Ile trwa mentoring?", a: "Program Menedżer 2.0 trwa 16 tygodni. Przy mentoringu dla CEO zakres i czas ustalamy indywidualnie." },
+        { q: "Ile trwa mentoring?", a: "Programy Menedżer 2.0 i CEO 2.0 trwają 16 tygodni. Jeśli masz jedną konkretną sprawę, możemy zacząć od 4 sesji na jeden temat. Po programie możesz zostać na sesji raz w miesiącu." },
+        { q: "Czym jest sesja diagnostyczna?", a: "To płatna, 60-minutowa sesja na Twoim temacie. Robimy testy albo pracujemy na wynikach, które już masz, i ustalamy pierwsze cele. Jeśli w ciągu 14 dni wejdziesz w program, jej koszt odliczam od ceny programu." },
+        { q: "Czy muszę mieć zrobiony DISC albo Gallupa?", a: "Nie. Na starcie robisz moje testy behawioralne. Jeśli masz już wyniki DISC albo Gallup CliftonStrengths, przynieś je, pracujemy także na nich." },
         { q: "Czy sesje są online?", a: "Tak, wszystkie sesje odbywają się online. Łączysz się z miejsca, w którym czujesz się swobodnie, a pracować możemy z każdego miejsca na świecie. Moi klienci łączyli się m.in. z Kazachstanu i Dubaju." },
-        { q: "Czy firma może opłacić mentoring?", a: "Tak. Fakturę wystawia Linkaris Sp. z o.o., więc mentoring może być kosztem firmy." },
+        { q: "Czy firma może opłacić mentoring?", a: "Tak, to częsta sytuacja. Cele możemy ustalić razem z Twoim przełożonym albo działem HR, a to, co mówisz na sesjach, zostaje między nami. Fakturę VAT wystawia Linkaris Sp. z o.o." },
+        { q: "Czy mogę kontaktować się między sesjami?", a: "Tak. Piszesz do mnie mailem, odpowiadam w ciągu dnia roboczego. Gdy sprawa jest pilna, umawiamy krótki telefon, do 15 minut." },
+        { q: "Co, jeśli muszę przełożyć sesję?", a: "Przełożenie jest bezpłatne, jeśli dasz znać co najmniej 24 godziny wcześniej." },
         { q: "Czy to, o czym rozmawiamy, zostaje między nami?", a: "Tak. To, co mówisz na sesjach, zostaje między nami, także wtedy, gdy mentoring opłaca Twój pracodawca." },
       ],
     },
