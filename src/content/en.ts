@@ -718,7 +718,7 @@ export const en: Content = {
           "an influence map and networking without pushiness",
           "a concrete implementation plan after the training",
         ],
-        cta: { label: "Programme and sign-up", href: "https://lukaszchomicz.pl/lider-bez-blokad/", external: true },
+        cta: { label: "Programme and sign-up", href: "/en/leader-without-blocks" },
       },
     ],
     past: {
@@ -767,8 +767,8 @@ export const en: Content = {
     },
     online: {
       title: "Online course: The Leader's Path",
-      body: "The online course for managers is in the works. Drop me a line and I'll let you know when it launches.",
-      action: "Tell me when it launches",
+      body: "A 12-month programme, in Polish, for specialists moving into a leader or manager role.",
+      action: "See the programme",
     },
   },
   linkaris: {

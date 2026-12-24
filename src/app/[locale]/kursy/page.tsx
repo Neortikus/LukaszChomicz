@@ -1,6 +1,6 @@
 import { CtaBand, Items, PageHead, SectionHeading } from "@/components/Blocks";
 import { loadPage, pageMetadata, type PageProps } from "@/lib/page";
-import { mailto } from "@/content/site";
+import { Link } from "@/i18n/navigation";
 
 export const generateMetadata = ({ params }: PageProps) =>
   pageMetadata(params, "/kursy", (c) => ({
@@ -29,9 +29,9 @@ export default async function CoursesPage({ params }: PageProps) {
           <h2>{k.online.title}</h2>
           <div className="stack">
             <p>{k.online.body}</p>
-            <a className="btn btn--ghost" href={mailto(k.online.title)}>
+            <Link className="btn btn--ghost" href="/kurs">
               {k.online.action}
-            </a>
+            </Link>
           </div>
         </div>
       </section>

@@ -718,7 +718,7 @@ export const pl: Content = {
           "mapa wpływu i networking bez nachalności",
           "konkretny plan wdrożenia po szkoleniu",
         ],
-        cta: { label: "Program i zapisy", href: "https://lukaszchomicz.pl/lider-bez-blokad/", external: true },
+        cta: { label: "Program i zapisy", href: "/lider-bez-blokad" },
       },
     ],
     past: {
@@ -767,8 +767,8 @@ export const pl: Content = {
     },
     online: {
       title: "Kurs online Droga Lidera",
-      body: "Kurs online dla menedżerów jest w przygotowaniu. Napisz, a dam znać, kiedy ruszy.",
-      action: "Chcę wiedzieć o starcie",
+      body: "12-miesięczny program dla specjalistów, którzy chcą przejść do roli lidera lub menedżera.",
+      action: "Poznaj program",
     },
   },
   linkaris: {
