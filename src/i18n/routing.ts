@@ -20,6 +20,8 @@ export const routing = defineRouting({
     "/konsultacje": { pl: "/konsultacje", en: "/consultation" },
     "/kurs": { pl: "/kurs", en: "/course" },
     "/lider-bez-blokad": { pl: "/lider-bez-blokad", en: "/leader-without-blocks" },
+    "/wydarzenia/lider-2027": { pl: "/wydarzenia/lider-2027", en: "/events/leader-2027" },
+    "/akademia-lidera": { pl: "/akademia-lidera", en: "/leader-academy" },
     "/media": "/media",
     "/linkaris": "/linkaris",
     "/o-mnie": { pl: "/o-mnie", en: "/about" },

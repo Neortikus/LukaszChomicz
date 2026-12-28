@@ -682,7 +682,7 @@ export const en: Content = {
           "the first sentence of the conversation with your employee",
           "how AI helps sharpen the rule and rehearse the conversation",
         ],
-        cta: { label: "Sign up for the webinar", href: "mailto:biuro@lukaszchomicz.pl?subject=Webinar%205%20stycznia%20-%20zapis", external: true },
+        cta: { label: "Sign up for the webinar", href: "https://panel.lukaszchomicz.pl/w/waskie-gardlo", external: true },
       },
       {
         slug: "lider-2027",
@@ -693,7 +693,7 @@ export const en: Content = {
         facts: [
           { label: "Hours and group", value: "9:00-17:00, 12-16 people" },
           { label: "For", value: "business owners, managers, team leaders" },
-          { label: "Included", value: "workshop, workbook, exercise cards, certificate" },
+          { label: "Price", value: "PLN 797 gross until 17 Jan, then PLN 997" },
         ],
         points: [
           "a map of 10 decisions and 3 chosen to hand over",
@@ -702,7 +702,7 @@ export const en: Content = {
           "a week with protected blocks in your calendar",
           "AI prompts for a leader's work and a 90-day plan",
         ],
-        cta: { label: "Book a seat", href: "mailto:biuro@lukaszchomicz.pl?subject=Lider%202027%2C%2030%20stycznia%20-%20rezerwacja", external: true },
+        cta: { label: "Programme and booking", href: "/en/events/leader-2027" },
       },
       {
         slug: "karkonosze-2027",
@@ -755,7 +755,7 @@ export const en: Content = {
           "team accountability, goals and priorities",
           "AI in a leader's work, numbers and developing successors",
         ],
-        cta: { label: "Ask about the Academy", href: "mailto:biuro@lukaszchomicz.pl?subject=Akademia%20Lidera", external: true },
+        cta: { label: "See the Academy", href: "/en/leader-academy" },
       },
     ],
     past: {

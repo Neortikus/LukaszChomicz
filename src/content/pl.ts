@@ -682,7 +682,7 @@ export const pl: Content = {
           "pierwsze zdanie rozmowy z pracownikiem",
           "jak AI pomaga doprecyzować zasadę i przećwiczyć rozmowę",
         ],
-        cta: { label: "Zapisz się na webinar", href: "mailto:biuro@lukaszchomicz.pl?subject=Webinar%205%20stycznia%20-%20zapis", external: true },
+        cta: { label: "Zapisz się na webinar", href: "https://panel.lukaszchomicz.pl/w/waskie-gardlo", external: true },
       },
       {
         slug: "lider-2027",
@@ -693,7 +693,7 @@ export const pl: Content = {
         facts: [
           { label: "Godziny i grupa", value: "9:00-17:00, 12-16 osób" },
           { label: "Dla kogo", value: "właściciele firm, menedżerowie, kierownicy" },
-          { label: "W cenie", value: "warsztat, workbook, karty ćwiczeń, zaświadczenie" },
+          { label: "Cena", value: "797 zł brutto do 17.01, potem 997 zł" },
         ],
         points: [
           "mapa 10 decyzji i 3 wybrane do oddania",
@@ -702,7 +702,7 @@ export const pl: Content = {
           "tydzień z blokami w kalendarzu",
           "polecenia AI do pracy lidera i plan na 90 dni",
         ],
-        cta: { label: "Zarezerwuj miejsce", href: "mailto:biuro@lukaszchomicz.pl?subject=Lider%202027%2C%2030%20stycznia%20-%20rezerwacja", external: true },
+        cta: { label: "Program i zapisy", href: "/wydarzenia/lider-2027" },
       },
       {
         slug: "karkonosze-2027",
@@ -755,7 +755,7 @@ export const pl: Content = {
           "odpowiedzialność zespołu, cele i priorytety",
           "AI w pracy lidera, liczby i rozwój następców",
         ],
-        cta: { label: "Zapytaj o Akademię", href: "mailto:biuro@lukaszchomicz.pl?subject=Akademia%20Lidera", external: true },
+        cta: { label: "Program Akademii", href: "/akademia-lidera" },
       },
     ],
     past: {
