@@ -279,7 +279,7 @@ export const pl: Content = {
       title: "Automatyzacje, które odciążają zespół",
       body: [
         "Wchodząc do firmy jako interim, patrzę też na to, co zabiera ludziom czas, a nie wymaga ich głowy: ręczne raporty, przepisywanie danych między systemami, odpowiedzi na powtarzalne pytania, zbieranie informacji z kilku źródeł. Tam, gdzie to ma sens, układamy proste automatyzacje i asystentów AI, którzy przejmują tę pracę.",
-        "Na co dzień pracuję z Claude, ChatGPT i Make.com. Buduję asystentów AI do analiz, ofert i raportów, projektuję automatyzacje łączące arkusze, bazy danych i narzędzia, z których korzysta zespół, oraz tworzę proste aplikacje wspierające sprzedaż i rozwój liderów. Uczestniczę we wdrożeniu CRM Bitrix24 po stronie klienta.",
+        "Na co dzień pracuję z Claude, ChatGPT i Make.com. Buduję asystentów AI do analiz, ofert i raportów, projektuję automatyzacje łączące arkusze, bazy danych i narzędzia, z których korzysta zespół, oraz tworzę proste aplikacje wspierające sprzedaż i rozwój liderów.",
         "Nie jestem programistą i nie sprzedaję wdrożeń IT. Moja rola polega na tym, żeby wskazać, co warto zautomatyzować, ułożyć proces i uruchomić rozwiązanie, które zespół rozumie i z którego faktycznie korzysta. Przy większych systemach współpracuję z dostawcą.",
       ],
       items: [

@@ -279,7 +279,7 @@ export const en: Content = {
       title: "Automations that take load off the team",
       body: [
         "When I join a company as an interim, I also look at what takes up people's time without needing their judgement: manual reports, copying data between systems, answering the same questions, gathering information from several sources. Where it makes sense, we set up simple automations and AI assistants that take over that work.",
-        "I work with Claude, ChatGPT and Make.com every day. I build AI assistants for analyses, proposals and reports, design automations that connect spreadsheets, databases and the tools the team uses, and create simple apps that support sales and leadership development. I take part in a Bitrix24 CRM rollout on the client side.",
+        "I work with Claude, ChatGPT and Make.com every day. I build AI assistants for analyses, proposals and reports, design automations that connect spreadsheets, databases and the tools the team uses, and create simple apps that support sales and leadership development.",
         "I'm not a developer and I don't sell IT implementations. My role is to point out what is worth automating, design the process and launch a solution the team understands and actually uses. For larger systems I work with the vendor.",
       ],
       items: [
